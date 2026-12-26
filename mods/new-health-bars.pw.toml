@@ -1,0 +1,12 @@
+name = "Health Bars"
+filename = "healthbars-v26.3.2-mc26.3.x+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/A3VSiTms/versions/O7mzTdHh/healthbars-v26.3.2-mc26.3.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "b30ee5149497b26a001783c28717749abbbb4702bf141243a31a2803eb192a97816edcf74d4f4a7c3048c5c8dbe9f8e9f0c3eb2f935abc4a0194716d13d7a14c"
+
+[update.modrinth]
+mod-id = "A3VSiTms"
+version-id = "O7mzTdHh"

@@ -1,0 +1,12 @@
+name = "Streams Reflowing"
+filename = "StreamsReflowing-26.3-fabric-3.0.0-pre218.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oLS8HdJ1/versions/C2EcY1bO/StreamsReflowing-26.3-fabric-3.0.0-pre218.jar"
+hash-format = "sha512"
+hash = "ebff6e2a99f9731b933b78473b05dc5a6f0e6b4e55ecf3dee374ce58e9d75193023e592e1e92f6930c622425eb61154b2516439bd3955b2337db4270fc7ef3ed"
+
+[update.modrinth]
+mod-id = "oLS8HdJ1"
+version-id = "C2EcY1bO"

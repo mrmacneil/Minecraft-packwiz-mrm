@@ -1,0 +1,12 @@
+name = "SeasonHud-Fabric"
+filename = "seasonhud-fabric-26.3-2.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iDiIfZLX/versions/u1zIoJnk/seasonhud-fabric-26.3-2.0.12.jar"
+hash-format = "sha512"
+hash = "eae36bd268866b3795cb69cc43e59225eb85e31d9df3e2fed0d4e4d18e168ff0a319888a9bd5b6970a9e9802efee1de232027fa8c9d9a3ccc20b082b55de4ce3"
+
+[update.modrinth]
+mod-id = "iDiIfZLX"
+version-id = "u1zIoJnk"

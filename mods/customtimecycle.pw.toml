@@ -1,0 +1,12 @@
+name = "Custom Time Cycle"
+filename = "customtimecycle-fabric-0.2.1-26.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xuf4fk5b/versions/XgUtGbk6/customtimecycle-fabric-0.2.1-26.3.jar"
+hash-format = "sha512"
+hash = "10ba0c2a34282a6dd6e23ae001b49927e3ac93d89245430e4d1e845812e557130edba3889f7d3004473d1c0a20ed8ae2980c3ce4f545b6af81370c60b2741ca6"
+
+[update.modrinth]
+mod-id = "Xuf4fk5b"
+version-id = "XgUtGbk6"

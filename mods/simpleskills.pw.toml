@@ -1,0 +1,12 @@
+name = "simpleskills"
+filename = "simpleskills-1.4.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5UzHLVS5/versions/hjK56DvJ/simpleskills-1.4.9.jar"
+hash-format = "sha512"
+hash = "91956f40143598adb225623aa7fb2d70eb18fbcdf12b4a73ce5a9e42b9915446382ddb7c9127da85181aa64b6fea90f4b98a42bc9db4254a3c699339bba7b58d"
+
+[update.modrinth]
+mod-id = "5UzHLVS5"
+version-id = "hjK56DvJ"

@@ -1,0 +1,12 @@
+name = "VeinMiner Enchantment"
+filename = "veinminer-enchant-2.14.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4sP0LXxp/versions/8PcSaPJW/veinminer-enchant-2.14.1.jar"
+hash-format = "sha512"
+hash = "ddba6d51587e8edcf6a996321977a9c8a8ec8cb7944ccb1402b97b8ee7079c9915a6dbca735b0ae0dc07851e49131a931873b8b123732e3eeb0e33502e6c7fd1"
+
+[update.modrinth]
+mod-id = "4sP0LXxp"
+version-id = "8PcSaPJW"
