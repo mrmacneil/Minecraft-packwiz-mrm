@@ -1,0 +1,12 @@
+name = "Cristel Lib"
+filename = "cristellib-fabric-26.3-3.1.12.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/cl223EMc/versions/FuH9KtJD/cristellib-fabric-26.3-3.1.12.jar"
+hash-format = "sha512"
+hash = "517413f269e995e80ed761235ad173710ae88ab8f310ce95f2d963f4bae00a4ae630fee482db7f3f3e46041c8ce4abbb68c6148842b48c2fd7b421d00d48fdf7"
+
+[update.modrinth]
+mod-id = "cl223EMc"
+version-id = "FuH9KtJD"

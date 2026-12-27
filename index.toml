@@ -31,6 +31,11 @@ hash = "33c3aa703746a18832f18ac546bc9aa1c38ef51916c057bcdca98a7e1657bd4a"
 metafile = true
 
 [[files]]
+file = "mods/chunky.pw.toml"
+hash = "b8778233996ac3e7c8376c5280bc2b3b968f156ac8fe4046cc43f414f49704f6"
+metafile = true
+
+[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "5752e68e06d0f59a99e27b618a3e0349a80d93a6e05694e9f9cdf683ada18cf4"
 metafile = true
@@ -48,6 +53,11 @@ metafile = true
 [[files]]
 file = "mods/craterlib.pw.toml"
 hash = "532c66b34ca2136cbe2279f2312b339061ad0716109be5e58c8ed35b637332d9"
+metafile = true
+
+[[files]]
+file = "mods/cristel-lib.pw.toml"
+hash = "cff3ebd0dd43d542a0653e8f1282b059197f301b59a748417ea0579421068953"
 metafile = true
 
 [[files]]
@@ -126,6 +136,11 @@ hash = "f2552789c61d284d77c0691611ba99ad7dcad7ca3538effacf67e856f5551e68"
 metafile = true
 
 [[files]]
+file = "mods/explorify.pw.toml"
+hash = "27a6b96643e8093ccf6a111679ffe064f68efa5552dfee976c64a31e1ebd6fa6"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "e330d7518f13758b1ac555b8884f4491da75bed86e6185553b12b9ec20daccd0"
 metafile = true
@@ -138,6 +153,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
 hash = "8fa96ee7a64fb5ef62fb8d109118fe9f21c23785123498973a662f285699fd4d"
+metafile = true
+
+[[files]]
+file = "mods/fast-backups.pw.toml"
+hash = "58c09ab5eacd3c68df10a30eef5c66e16baf105de483ac0750c874c2773c3c83"
 metafile = true
 
 [[files]]
@@ -191,6 +211,11 @@ hash = "10f05d29e85653591cd42177517d98442023bcf7c1c036f407efd2806d773304"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "f457db881098cda9b83de20eeec8c18966bdc583dbd56935760cf698e06d2689"
+metafile = true
+
+[[files]]
 file = "mods/lambdynamiclights.pw.toml"
 hash = "9d83cc638c8a28dd57c1d18983b262d48bf94965a29c29962650a12f3133728f"
 metafile = true
@@ -213,6 +238,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "7fc6d91a7c82427db880230df5b0c6e82f1f1f06ed370a9352abc321d36bfa20"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "63b5c0c0bf690c49831ed249dc66e02d1449ae965dc307985393d7e3ce9fbf66"
 metafile = true
 
 [[files]]
@@ -248,6 +278,11 @@ metafile = true
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
 hash = "b757593c2be33c8a1e7d361d9ef0d36d34cf796e32a5fc8006cb94b789d261ac"
+metafile = true
+
+[[files]]
+file = "mods/no-creeper-grief.pw.toml"
+hash = "a503ad3c033619833de8a8d6af430daaee7371a460b7e0d56a97604841a07c66"
 metafile = true
 
 [[files]]
@@ -293,6 +328,16 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "dadc1152de5572da43228dfabb526e8970ee8bcc3baecdd5c1ef5864b1e81162"
+metafile = true
+
+[[files]]
+file = "mods/reliable-recipe-viewer.pw.toml"
+hash = "e2ae0cacd6fa5078b7e1ebefbdc7fbbec1cdea8bc3d46a559d86e79204b1e0db"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "bb9b999ff9700d1c2df22498d6808bf9360c662d4b6e841f7581b6f8ef754e22"
 metafile = true
 
 [[files]]
@@ -351,8 +396,28 @@ hash = "77308237d3f7618b78c66b237f4806032ee7eaf80541fc79b944dcd732990308"
 metafile = true
 
 [[files]]
+file = "mods/structory-towers.pw.toml"
+hash = "498c91796c826eddb4a69cb946556e5b13acc135f81cc60c6da12ffee9a7aa96"
+metafile = true
+
+[[files]]
+file = "mods/structory.pw.toml"
+hash = "2d71c4cde74ade04ab3a790a166b0e050315072f0089ddea711d1cb327bc872a"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "7ace93021833c7f87039709f7f1262edd1f0d08594d189b21f766d0615ffcf2d"
+metafile = true
+
+[[files]]
 file = "mods/the-roads-more-travelled.pw.toml"
 hash = "6778fd2b7ef4e3d369ce33eb40f0122b3a87a51b4f0c7739a8f37ae06ad7669c"
+metafile = true
+
+[[files]]
+file = "mods/towns-and-towers.pw.toml"
+hash = "e18c6d35920ce9d6d36f6b77e86cdacfea42d61f0254ddd1008b44014a707172"
 metafile = true
 
 [[files]]

@@ -1,0 +1,12 @@
+name = "Reliable Recipe Viewer (RRV)"
+filename = "reliable-recipe-viewer-9.0.4+26.3-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5VolwT6c/versions/pgs6rQjH/reliable-recipe-viewer-9.0.4%2B26.3-fabric.jar"
+hash-format = "sha512"
+hash = "e23524f9fc30d03323989880dce95e237a98327ff211d474d52ea75afabfb41344298a674c0aeafab099732f849c0cfe4ba7e03de83f4951e233113a66ad67ec"
+
+[update.modrinth]
+mod-id = "5VolwT6c"
+version-id = "pgs6rQjH"

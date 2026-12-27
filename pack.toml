@@ -1,12 +1,12 @@
 name = "FAbric"
 author = "mrmacneil"
-version = "1.0.6"
+version = "1.0.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "703342ca1c8c6ab7ce9450cc4cfa55b923b06f7b038d16d539e0b5a1f3b6ee97"
+hash = "17c5ed093313c75db90a11201a07df7ab02c5cc315e72eeb36b38a6c02f5dcd1"
 
 [versions]
 fabric = "0.20.1"

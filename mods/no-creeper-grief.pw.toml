@@ -1,0 +1,12 @@
+name = "No Creeper Grief"
+filename = "no-creeper-grief-v1.4.0.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/flHpkyzN/versions/vf43EYB6/no-creeper-grief-v1.4.0.jar"
+hash-format = "sha512"
+hash = "a6a2e22e3da2e6b24545c14a9b306e9ca3cb73cc5d496fb574efab40896672283557c6a13e50773bfba2964bfddd38394862b03f8731e730b948491ba38b5dda"
+
+[update.modrinth]
+mod-id = "flHpkyzN"
+version-id = "vf43EYB6"
