@@ -156,11 +156,6 @@ hash = "30c1d16467261f3ae7b7186923ee3cc4c9d45d1909b17fdd2b92172b82d90f6e"
 metafile = true
 
 [[files]]
-file = "mods/iris.pw.toml"
-hash = "ab82a29ddda694a6aaa1348b51be419ee6bd1045841349456912006b72f1bb2f"
-metafile = true
-
-[[files]]
 file = "mods/jade.pw.toml"
 hash = "10f05d29e85653591cd42177517d98442023bcf7c1c036f407efd2806d773304"
 metafile = true
@@ -287,12 +282,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "bf40a285f33d0debcc92a9dc82af3f90cac47eb953b22586cc80a9bb1b812f24"
+hash = "bab3b0fba2a51d14ad304acacef624dbb98e70c73a9b708b57159af1dd1218ea"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "4e3d1f09b026edeed232b3b76c9d12b7b3d2c20cab77ad1206f2804c396d1b85"
+hash = "95ed46e8e2dd83c2005da74caf94b85716ca54e73b3d1d56722416a0fac1a476"
 metafile = true
 
 [[files]]
