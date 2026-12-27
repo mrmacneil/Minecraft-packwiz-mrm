@@ -21,6 +21,11 @@ hash = "96a2274319178219a7cd82e10c63292159cbf1bed22e6cbf914ff1b7bad65719"
 metafile = true
 
 [[files]]
+file = "mods/boat-item-view.pw.toml"
+hash = "c5f5715ed568e1002c25533c847c2636c453fa88db55ff39d8c18d1474e356b8"
+metafile = true
+
+[[files]]
 file = "mods/bundle-upgrade.pw.toml"
 hash = "33c3aa703746a18832f18ac546bc9aa1c38ef51916c057bcdca98a7e1657bd4a"
 metafile = true
@@ -66,6 +71,16 @@ hash = "e669abb98ab6639952126e70330d616b1c233b999a215eaaf876e059647b1508"
 metafile = true
 
 [[files]]
+file = "mods/diagonal-walls.pw.toml"
+hash = "f577540f7b706c6d2f0ffb704fe7e3300425875736d54659f813050087fbe93e"
+metafile = true
+
+[[files]]
+file = "mods/diagonal-windows.pw.toml"
+hash = "d59366af03fdc6ed3dc906b51ad2cee3704576b81e9c4a7cbad45db1ba388768"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "2c0862c8eaae67ef174116690a6069b863d00fadcb0c4d52e5fb19dd38723a0b"
 metafile = true
@@ -73,6 +88,16 @@ metafile = true
 [[files]]
 file = "mods/easy-anvils.pw.toml"
 hash = "3cbba49cc021fdc49b190c80bc0afdffe2987a5a9db655989d6c0db1df8410ce"
+metafile = true
+
+[[files]]
+file = "mods/easy-magic.pw.toml"
+hash = "2f458f6f7eff778839cada41f37484fb1ac0692d6301d2d090df7e277fa04d04"
+metafile = true
+
+[[files]]
+file = "mods/easy-shulker-boxes.pw.toml"
+hash = "c791c7015778fba49bc6d3d5a535acc57b2d6dae1ae8233b50a5b512ed64eee6"
 metafile = true
 
 [[files]]
@@ -108,6 +133,11 @@ metafile = true
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
 hash = "de09232178aa70a131369372fa273affb45951cea5785ac6657b59fbc0f3fc74"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "8fa96ee7a64fb5ef62fb8d109118fe9f21c23785123498973a662f285699fd4d"
 metafile = true
 
 [[files]]
@@ -226,6 +256,11 @@ hash = "a7d6c180d30ec1c1733cf41c2deab0f794b2cc7446391ca271d701d4e8182186"
 metafile = true
 
 [[files]]
+file = "mods/open-together.pw.toml"
+hash = "c3742d4fb2d8bc04f4d36558b211ef9e72196f2fbd708bf450b24ba3cc5c90d3"
+metafile = true
+
+[[files]]
 file = "mods/particle-rain.pw.toml"
 hash = "3276ae5a7043b7382bda38d6fc29242a70f34e13a014e463b78637e91e4f6821"
 metafile = true
@@ -233,6 +268,11 @@ metafile = true
 [[files]]
 file = "mods/pick-up-notifier.pw.toml"
 hash = "f80ad2b777732e855d4ebb6bb3d9ef8caced1ab72ba5b7d735eb66211039b16b"
+metafile = true
+
+[[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "e7c3356cc4343be3b54819299a4b8455e7a8fb4444492676f3f1a023bd95214a"
 metafile = true
 
 [[files]]
@@ -271,11 +311,6 @@ hash = "d4e262ce8911d165fd207d021c9508e7be7deb319e6049aeb810f8783269a827"
 metafile = true
 
 [[files]]
-file = "mods/shulkerboxtooltip.pw.toml"
-hash = "6195a317ab17d830e23ac62c7f6a6ee2743121559f2577bed68cb4227b7329f5"
-metafile = true
-
-[[files]]
 file = "mods/simpleskills.pw.toml"
 hash = "50eecc0229048a51bd210d8ed1f504d7d80163b4584e45ef24bf75c93e8534ab"
 metafile = true
@@ -301,6 +336,16 @@ hash = "b40a0be49aa6fbade2fc2b2aaa2cd4b87d85880c3fd5780105104685cc571d92"
 metafile = true
 
 [[files]]
+file = "mods/stonecutting-upgrade.pw.toml"
+hash = "28751644be9856220c5e38b1bf1ff5acead7def3432bf39dbcd27b3bdc0420b5"
+metafile = true
+
+[[files]]
+file = "mods/stoneworks.pw.toml"
+hash = "58460615f713b98da9a01be7a3dc4809a401c7932c43e08076fab14e406558fe"
+metafile = true
+
+[[files]]
 file = "mods/streams-reflowing.pw.toml"
 hash = "77308237d3f7618b78c66b237f4806032ee7eaf80541fc79b944dcd732990308"
 metafile = true
@@ -323,6 +368,11 @@ metafile = true
 [[files]]
 file = "mods/veinminer.pw.toml"
 hash = "26f36dd8f71a297dc3f0060e38c0d7b54642d3bada6ef1307f9e08f1ef97e34b"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "956761cf150fb7f90e36e0a3ebc14dbcf5a0a3ead1a8871de0727092bf5f599c"
 metafile = true
 
 [[files]]
