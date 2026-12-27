@@ -136,6 +136,11 @@ hash = "9306df0ef1504593bd786b5eb8c8609700e2810ed7c4793c09443a57c90c22bd"
 metafile = true
 
 [[files]]
+file = "mods/gla.pw.toml"
+hash = "0b214bff30db5a2975633bcfc77dbfc3b5151d1e65d8f4127274c5f5e127e2f1"
+metafile = true
+
+[[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "394621e0944faadb338dba1244f6fbd6f5f648ee7af9f95b46eae16a0df093ce"
 metafile = true
